@@ -1,8 +1,8 @@
-### 👋 مرحبًا، أنا مصطفى فرج الله
-- 💻 مطور ويب في Infinity Group – طنطا
-- 🔭 أعمل حاليًا على مشاريع Laravel وواجهات إدارة
-- 📫 تواصل معي: mostafafara04@gmail.com
-- ### 🛠️ اللغات والأدوات
+#  مرحبًا، أنا مصطفى فرج الله
+-  مطور ويب في Infinity Group – طنطا
+-  أعمل حاليًا على مشاريع Laravel وواجهات إدارة
+-  تواصل معي: mostafafara04@gmail.com
+- ###  اللغات والأدوات
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40" height="40" alt="PHP"/> 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="40" height="40" alt="Laravel"/> 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/> 
